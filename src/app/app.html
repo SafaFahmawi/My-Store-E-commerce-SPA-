@@ -1,0 +1,22 @@
+<header class="main-navbar">
+  <nav class="nav-container">
+    <a routerLink="/" class="logo">
+      <span class="brand-dot"></span> MY-STORE
+    </a>
+
+    <div class="nav-links">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" class="nav-item">
+        Products
+      </a>
+
+      <a routerLink="/cart" routerLinkActive="active" class="nav-item cart-link">
+        <span>Cart</span>
+        <span class="cart-icon">🛒</span>
+      </a>
+    </div>
+  </nav>
+</header>
+
+<main class="main-content">
+  <router-outlet></router-outlet>
+</main>

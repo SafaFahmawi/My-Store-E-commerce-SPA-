@@ -1,0 +1,67 @@
+<div class="product-detail-wrapper" *ngIf="product$ | async as product; else loading">
+  <div class="container">
+    <div class="detail-grid">
+
+      <div class="image-section">
+        <div class="image-card">
+          <img [src]="product.imageUrl" [alt]="product.name">
+        </div>
+      </div>
+
+      <div class="info-section">
+        <nav class="breadcrumb">
+          <a routerLink="/">Products</a> / <span>{{ product.name }}</span>
+        </nav>
+
+        <h1 class="product-title">{{ product.name }}</h1>
+
+        <div class="price-tag">
+          <span class="amount">{{ product.price | currency }}</span>
+          <span class="stock-status">In Stock</span>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="quantity-box">
+          <label for="qty">Quantity:</label>
+          <select id="qty" name="quantity" [(ngModel)]="selectedQuantity" (change)="onQuantityChange($event)"
+            class="qty-select">
+            <option *ngFor="let n of [1,2,3,4,5,6,7,8,9,10]" [value]="n">{{ n }}</option>
+          </select>
+        </div>
+
+        <div class="description-box">
+          <h3>Description</h3>
+          <p>{{ product.description }}</p>
+        </div>
+
+        <div class="actions-group">
+          <button class="add-to-cart-btn" (click)="addToCart(product)">
+            <span class="icon">🛒</span> Add to Shopping Bag
+          </button>
+
+          <a routerLink="/" class="back-link">
+            <span class="arrow">←</span> Back to Collection
+          </a>
+        </div>
+
+        <div class="guarantee-tags">
+          <span>✨ Original Product</span>
+          <span>🚚 Free Delivery</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="success-toast" *ngIf="showToast" [class.show]="showToast">
+    ✅ Added {{ selectedQuantity }} items to your bag!
+  </div>
+</div>
+
+<ng-template #loading>
+  <div class="loading-full-page">
+    <div class="custom-loader"></div>
+    <p>Curating your selection...</p>
+  </div>
+</ng-template>

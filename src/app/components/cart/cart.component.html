@@ -1,0 +1,62 @@
+<div class="cart-page">
+  <header class="cart-header">
+    <h2>My Shopping Cart</h2>
+    <span class="item-count">{{ items.length }} Types of items</span>
+
+    <button *ngIf="items.length > 0" class="clear-cart-btn" (click)="clearWholeCart()">
+      <span class="trash-icon">🗑️</span> Clear Cart
+    </button>
+  </header>
+
+  <div class="cart-container" *ngIf="items.length > 0; else emptyCart">
+    <div class="cart-items-list">
+      <div class="cart-item" *ngFor="let item of items">
+        <div class="item-img">
+          <img [src]="item.imageUrl" [alt]="item.name">
+        </div>
+
+        <div class="item-info">
+          <h4>{{ item.name }}</h4>
+          <div class="price-qty-container">
+            <span class="item-price">{{ item.price | currency }}</span>
+
+            <div class="quantity-selector">
+              <button class="qty-btn" (click)="decreaseQty(item.id)">-</button>
+              <span class="qty-val">{{ item.quantity }}</span>
+              <button class="qty-btn" (click)="increaseQty(item)">+</button>
+            </div>
+          </div>
+        </div>
+
+        <button class="remove-btn" (click)="clearItem(item.id)">
+          <span class="icon">×</span> Remove
+        </button>
+      </div>
+    </div>
+
+    <aside class="cart-summary">
+      <div class="summary-card">
+        <h3>Order Summary</h3>
+        <div class="divider"></div>
+
+        <div class="summary-row total">
+          <span class="total-label">Total Amount</span>
+          <span class="total-price">{{ totalAmount | currency }}</span>
+        </div>
+
+        <a routerLink="/checkout" class="checkout-btn">Checkout Now</a>
+
+        <p class="trust-badge">🔒 Secure Checkout</p>
+
+      </div>
+    </aside>
+  </div>
+
+  <ng-template #emptyCart>
+    <div class="empty-cart">
+      <div class="empty-icon">🛒</div>
+      <p>Your cart feels a bit light...</p>
+      <a routerLink="/" class="shop-now-btn">Shop Our Collection</a>
+    </div>
+  </ng-template>
+</div>

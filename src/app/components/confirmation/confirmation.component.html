@@ -1,0 +1,30 @@
+<div class="conf-container">
+  <div class="conf-card">
+    <div class="success-icon">
+      <div class="check-mark">✓</div>
+    </div>
+
+    <h1>Thank you, {{ customerName }}!</h1>
+    <p class="main-msg">Your order for <strong>{{ totalAmount | currency }}</strong> has been placed successfully.</p>
+
+    <div class="order-details">
+      <div class="detail-row">
+        <span>Order Number:</span>
+        <strong>ORD#{{ orderId }}</strong>
+      </div>
+      <div class="detail-row">
+        <span>Order Date:</span>
+        <strong>{{ currentDate | date:'mediumDate' }}</strong>
+      </div>
+      <div class="detail-row">
+        <span>Status:</span>
+        <span class="status-pill">Confirmed</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button routerLink="/" class="btn-primary">Back to Product List</button>
+      <p class="support-text">Need help? <a href="#">Contact Support</a></p>
+    </div>
+  </div>
+</div>

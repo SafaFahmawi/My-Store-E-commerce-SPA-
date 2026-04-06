@@ -1,0 +1,28 @@
+<div class="products-page">
+  <div class="page-header">
+    <div class="title-section">
+      <h2>Featured Products</h2>
+      <p class="subtitle">Discover our latest collection</p>
+    </div>
+
+    <div class="stats-badge" *ngIf="products.length > 0">
+      <span>{{ products.length }} Products Found</span>
+    </div>
+  </div>
+
+  <div class="loading-state" *ngIf="isLoading && products.length === 0">
+    <div class="spinner"></div>
+    <p>Loading the best deals for you...</p>
+  </div>
+
+  <div class="product-grid" *ngIf="products.length > 0">
+    <app-product-item *ngFor="let p of products" [product]="p" (addToCartEvent)="onAddToCart($event)">
+    </app-product-item>
+  </div>
+
+  <div class="empty-state" *ngIf="!isLoading && products.length === 0">
+    <div class="empty-icon">📂</div>
+    <p>No products available right now.</p>
+    <button (click)="loadProducts()" class="retry-btn">Retry Loading</button>
+  </div>
+</div>

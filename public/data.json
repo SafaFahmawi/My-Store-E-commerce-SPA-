@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "name": "Classic White T-Shirt",
+        "price": 25,
+        "description": "Premium cotton basic tee, perfect for everyday wear with a comfortable fit.",
+        "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "id": 2,
+        "name": "Wireless Headphones",
+        "price": 120,
+        "description": "High-fidelity noise cancelling headphones with 30-hour battery life.",
+        "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "id": 3,
+        "name": "Smart Watch Series 7",
+        "price": 299,
+        "description": "Track your fitness, heart rate, and stay connected with this sleek smartwatch.",
+        "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "id": 4,
+        "name": "Leather Backpack",
+        "price": 85,
+        "description": "Durable and stylish leather backpack with a dedicated 15-inch laptop sleeve.",
+        "imageUrl": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "id": 5,
+        "name": "Mechanical Keyboard",
+        "price": 150,
+        "description": "RGB backlit mechanical keyboard with tactile switches for the best typing experience.",
+        "imageUrl": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "id": 6,
+        "name": "Classic Sunglasses",
+        "price": 85,
+        "description": "Timeless aviator style sunglasses with polarized lenses.",
+        "imageUrl": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?q=80&w=2080&auto=format&fit=crop"
+    },
+    {
+        "id": 7,
+        "name": "Urban Denim Jacket",
+        "price": 89,
+        "description": "A versatile denim jacket featuring a classic wash and reinforced stitching.",
+        "imageUrl": "https://images.unsplash.com/photo-1551537482-f2075a1d41f2?auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "id": 8,
+        "name": "Architectural Desk Lamp",
+        "price": 70,
+        "description": "Minimalist matte black lamp with adjustable arm and eye-protection LED technology.",
+        "imageUrl": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "id": 9,
+        "name": "Pro Running Shoes",
+        "price": 110,
+        "description": "Engineered for speed and comfort with advanced foam cushioning.",
+        "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "id": 10,
+        "name": "Mirrorless Camera v2",
+        "price": 950,
+        "description": "Professional grade mirrorless camera with 4K video and lightning-fast autofocus.",
+        "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=500&q=80"
+    }
+]

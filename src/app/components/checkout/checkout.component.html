@@ -1,0 +1,55 @@
+<div class="checkout-container">
+    <div class="checkout-card">
+        <h2>Checkout Details</h2>
+
+        <form #checkoutForm="ngForm" (ngSubmit)="submit(checkoutForm)" novalidate>
+
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" [(ngModel)]="name" #nameField="ngModel" required minlength="3"
+                    pattern="^[a-zA-Z\s]+$" placeholder="Enter your full name" class="form-control"
+                    [class.is-invalid]="nameField.invalid && (nameField.touched || checkoutForm.submitted)" />
+
+                <div class="error-msg" *ngIf="nameField.invalid && (nameField.touched || checkoutForm.submitted)">
+                    <small *ngIf="nameField.errors?.['required']">Name is required to proceed.</small>
+                    <small *ngIf="nameField.errors?.['minlength']">Must be at least 3 characters.</small>
+                    <small *ngIf="nameField.errors?.['pattern']">Numbers and symbols are not allowed.</small>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="address">Shipping Address</label>
+                <input type="text" id="address" name="address" [(ngModel)]="address" #addressField="ngModel" required
+                    minlength="6" pattern="^[a-zA-Z\s,]+$" placeholder="Street, City, Country" class="form-control"
+                    [class.is-invalid]="addressField.invalid && (addressField.touched || checkoutForm.submitted)" />
+
+                <div class="error-msg" *ngIf="addressField.invalid && (addressField.touched || checkoutForm.submitted)">
+                    <small *ngIf="addressField.errors?.['required']">Address is required for delivery.</small>
+                    <small *ngIf="addressField.errors?.['minlength']">Address must be at least 6 characters.</small>
+
+                    <small *ngIf="addressField.errors?.['pattern']">Numbers and symbols are not allowed in the
+                        address.</small>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" name="phone" [(ngModel)]="phone" #phoneField="ngModel" required
+                    pattern="^[0-9]+$" minlength="10" placeholder="Enter your phone number" class="form-control"
+                    [class.is-invalid]="phoneField.invalid && (phoneField.touched || checkoutForm.submitted)" />
+
+                <div class="error-msg" *ngIf="phoneField.invalid && (phoneField.touched || checkoutForm.submitted)">
+                    <small *ngIf="phoneField.errors?.['required']">Phone number is required.</small>
+                    <small *ngIf="phoneField.errors?.['pattern']">Only numbers are allowed.</small>
+                    <small *ngIf="phoneField.errors?.['minlength']">Phone must be at least 10 digits.</small>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn" [disabled]="checkoutForm.invalid">
+                Confirm Order
+            </button>
+
+            <a routerLink="/cart" class="back-link">Return to Cart</a>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,130 @@
+@use 'variables' as var;
+
+.conf-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    padding: 20px;
+    background-color: var.$bg-color;
+}
+
+.conf-card {
+    background: var.$white;
+    max-width: 550px;
+    width: 100%;
+    padding: 3rem;
+    border-radius: var.$border-radius;
+    box-shadow: var.$shadow-md;
+    text-align: center;
+    animation: fadeIn 0.6s ease-out;
+
+    .success-icon {
+        width: 80px;
+        height: 80px;
+        background: #4caf50;
+        border-radius: 50%;
+        margin: 0 auto 2rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+
+        .check-mark {
+            color: white;
+            font-size: 3rem;
+            font-family: Arial, sans-serif;
+        }
+    }
+
+    h1 {
+        color: var.$primary-color;
+        margin-bottom: 1rem;
+        font-size: 2rem;
+    }
+
+    .main-msg {
+        color: #666;
+        margin-bottom: 2rem;
+    }
+}
+
+.order-details {
+    background: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 2.5rem;
+    text-align: left;
+
+    .detail-row {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 0.8rem;
+        font-size: 0.95rem;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+
+        span {
+            color: #888;
+        }
+
+        strong {
+            color: var.$primary-color;
+        }
+
+        .status-pill {
+            background: #e8f5e9;
+            color: #2e7d32;
+            padding: 2px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+    }
+}
+
+.actions {
+    .btn-primary {
+        background: var.$primary-color;
+        color: white;
+        border: none;
+        padding: 15px 40px;
+        border-radius: 30px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: var.$transition;
+        width: 100%;
+
+        &:hover {
+            background: var.$accent-color;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(var.$accent-color, 0.2);
+        }
+    }
+
+    .support-text {
+        margin-top: 1.5rem;
+        font-size: 0.9rem;
+        color: #aaa;
+
+        a {
+            color: var.$accent-color;
+            text-decoration: none;
+        }
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
