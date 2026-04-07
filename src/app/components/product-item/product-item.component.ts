@@ -18,10 +18,9 @@ export class ProductItemComponent {
 
   constructor() { }
 
-  onQuantityChange(event: any) {
-    const value = event.target.value;
+  onQuantityChange(value: number) {
     this.selectedQuantity = Number(value);
-    console.log("New Quantity:", this.selectedQuantity);
+    console.log("New Quantity (Item Component):", this.selectedQuantity);
   }
 
   addToCart(): void {

@@ -34,8 +34,7 @@ export class ProductDetailComponent implements OnInit {
     );
   }
 
-  onQuantityChange(event: any) {
-    const value = event.target.value;
+  onQuantityChange(value: number) {
     this.selectedQuantity = Number(value);
     console.log("New Quantity:", this.selectedQuantity);
   }

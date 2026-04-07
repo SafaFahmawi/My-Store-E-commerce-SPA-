@@ -37,7 +37,7 @@ To get the project up and running on your local machine, follow these steps:
 1.  **Clone the Repository:**
     ```bash
     git clone <your-repository-url>
-    cd my-store
+    cd My-Store-E-commerce-SPA--main
     ```
 
 2.  **Install Dependencies:**
